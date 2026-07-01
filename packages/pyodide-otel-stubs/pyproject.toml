@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyodide-otel-stubs"
+version = "0.1.0"
+description = "No-op opentelemetry and grpc stubs for Pyodide / WASM"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["opentelemetry*", "grpc*"]
